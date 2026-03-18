@@ -1,0 +1,5 @@
+PolyDice        KEYWORD1
+ensureSeeded	KEYWORD2
+roll            KEYWORD2
+rollSum	        KEYWORD2
+rollMultiple	KEYWORD2
